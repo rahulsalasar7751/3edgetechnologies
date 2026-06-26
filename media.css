@@ -1,0 +1,404 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@media screen and (min-width:320px) and (max-width:570px)
+    
+    {
+    
+   .upperbox{
+    flex-direction: column;
+   }
+   .downbox{
+    flex-direction: column;
+   }
+    .downbox1{
+   margin: auto;
+   margin-top: 10px;
+   }
+   .lastbox{
+    flex-direction: column;
+   }
+   .nav1 {
+    flex-direction: column;
+    height: unset;
+    width: unset;
+ 
+}
+.upperbox1 {
+    height: 281px;
+    width: 300px;
+    margin: auto;
+}
+.test1{
+    margin: unset;
+    flex-direction: column;
+}
+.test2{
+    flex-direction: column;
+    margin: unset;
+}
+.nav1box1{
+    flex-direction: column;
+    align-items: normal;
+}
+.bala ul{
+    flex-direction: column;
+}
+    .downbox2{
+   margin: auto;
+   margin-top: 10px;
+   }
+    .downbox3{
+   margin: auto;
+   margin-top: 10px;
+   }
+    .downbox4{
+   margin: auto;
+   margin-top: 10px;
+   }
+   .lastbox1{
+    width: unset;
+   }
+   .lastbox1 p
+{
+    margin: unset;
+}
+/* --------------------industries */
+.industriesline1{
+height: unset;
+width: unset;
+flex-direction: column;
+}
+.indusline1{
+    height: unset;
+    width: unset;
+}
+.indusline2{
+    height: unset;
+    width: unset;
+}
+.industriesline3{
+    flex-direction: column;
+}
+.industriesline4{
+    flex-direction: column;
+}
+.industriesline5{
+    height: unset;
+    width: unset;
+}
+.love2{
+    height: unset;
+    width: unset;
+}
+.love1{
+    height: unset;
+    width: unset;
+}
+.love2 p{
+    height: unset;
+    width: unset;
+}
+.indusboximg1 {
+    height: unset;
+    width: unset;
+}
+.indusbox{
+    width: unset;
+    height: unset;
+}
+.indusbox2{
+    width: unset;
+}
+.indusboximg2{
+    width: unset;
+    height: unset;
+}
+.indusboximg3{
+    width: unset;
+    height: unset;
+}
+    .indusboximg4{
+        height: unset;
+        width: unset;
+    }
+
+.indusboximg5{
+height: unset;
+width: unset;
+}
+.nav2{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+}
+
+.inline3{
+    display: flex;
+    justify-content: center;
+}
+/* -----------service */
+.appdevelop1{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.appdevelopbox1{
+    height: unset;
+    width: unset;
+}
+.appdevelopbox2{
+height: unset;
+width: unset;
+}
+.appdevelop2{
+    height: unset;
+    width: unset;
+}
+.mobileline1{
+    height: unset;
+    width: unset;
+}
+.mobileline2{
+    height: unset;
+    width: unset;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.appdevelop3{
+    height: unset;
+    width: unset;
+}
+.appdevelop4{
+    height: unset;
+    width: unset;
+}
+.develop1{
+    height: unset;
+    width: unset;
+    font-size: 35px;
+}
+.develop2{
+    height: unset;
+    width: unset;
+    font-size: 27px;
+}
+.ritesh{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.develop3{
+    height: unset;
+    width: unset;
+}
+.appdevelop6{
+    height: unset;
+    width: unset;
+}
+.sita1{
+    height: unset;
+    width: unset;
+    font-size: 38px;
+}
+.sita2{
+    height: unset;
+    width: unset;
+    font-size: 28px;
+}
+.lastgourav{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.lastgourav2{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.appline6{
+    height: unset;
+    width: unset;
+}
+.appline1{
+    width: unset;
+    height: unset;
+    font-size: unset;
+}
+.mobilebox1{
+    height: unset;
+    width: unset;
+    padding-top: 2px;
+    margin-top: 9px;
+}
+/* --------portfolio */
+.portfoliobackground{
+    height: unset;
+    width: unset;
+}
+.portfoliolines{
+    height: unset;
+    width: unset;
+}
+.portfolioline1{
+    height: unset;
+    width: unset;
+    font-size: 9px;
+}
+
+.portfolioline9{
+    flex-direction: column;
+}
+.portfoliobox{
+     width: unset;
+    height: unset;
+    flex-direction: column;
+}
+.portfolioline10{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.portfoliobg2{
+    height: unset;
+    width: unset;   
+}
+.portbgimg{
+    height: unset;
+    width: unset;
+}
+.portbgimg img{
+    height: unset;
+    width: unset;
+}
+.portfolioline13{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.portfolioline14{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.portfolioline15{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.portfolioline16{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.portfolioline17{
+    flex-direction: column;
+    height: unset;
+    width: unset;
+}
+.ajaysir1{
+    height: unset;
+    width: unset;
+}
+.ajaysir2{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.gourav{
+    height: unset;
+    width: unset;
+}
+.rahulji2{
+    height: unset;
+    width: unset;
+}
+
+.rahulji3{
+    height: unset;
+    width: unset;
+}
+.rahulimg{
+    height: unset;
+    width: unset;
+}
+
+
+
+
+
+
+
+/* --------career */
+.careerline {
+height: unset;
+width: unset;
+}
+.careerline2 {
+    height: unset;
+    width: unset;
+    flex-direction: column;
+    position: unset;
+}
+.careerline3{
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.caline1{
+    height: unset;
+    width: unset;
+}
+.careline1{
+    height: unset;
+    width: unset;
+}
+.careline2 {
+    height: unset;
+    width: unset;
+    flex-direction: column;
+}
+.careerline4 {
+    height: unset;
+    width: unset;
+}
+.careerbackground{
+    height: unset;
+    width: unset;
+}
+.backcontant{
+    height: unset;
+    width: unset;
+}
+.back3{
+    height: unset;
+    width: unset;
+}
+.lastgourav{
+    flex-direction: column;
+}
+.lastgourav2{
+    flex-direction: column;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+/* --------- */
